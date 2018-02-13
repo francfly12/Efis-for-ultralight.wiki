@@ -41,4 +41,9 @@ If you are a newbee to all of this, like I was a few months ago, you need to :
 - Download and install processing for your plateform (win, linux, Mac only)
 - Make sure processing is properly installed, run some of their examples before if needed
 - download those files to your PC folder where you want to run them
-- It should result in a folder where you have 
+- It should result in a folder where you have 8 files (xxx.pde) plus a folder"data" with two images in it.
+- then run the file EFIS1_7.pde and the magic should come !
+
+Well, at first, it goes up and down in any direction, I know, but this is just because I use the mouse as input for many variables.
+
+**Comments **: If you want to edit, some of the comments are in french... much easier for me, plus we need some poetry there. Should not be too hard, that is not chinese, ask me if in trouble with that.
