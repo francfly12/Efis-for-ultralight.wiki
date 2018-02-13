@@ -11,7 +11,7 @@ The program is designed around an **800x480 pixels** resolution which is the one
 The symbology is taken from the one used by a famous aircraft manufacturer, but adapted for the limits and parameters used on a light Airplane. (called ULM, down here)
 All symbols are fully functional. Parameters are input to the program using the mouse for testing, but it will use a serial bus transmission in real life.
 
-It is divided in **6 sections** : 
+It is divided in **6 sections**. Each section corresponds to a zone of the screen and to a file (xxx.pde) : 
 
 **Attitude display:** provides pitch and roll attitude sphere. The roll index also provides sideslip indication. There are white indexes and green limits on the roll sphere.
 The pitch part also provides limitations and red V bars.
@@ -42,7 +42,7 @@ If you are a newbee to all of this, like I was a few months ago, you need to :
 - Make sure processing is properly installed, run some of their examples before if needed
 - download those files to your PC folder where you want to run them
 - It should result in a folder where you have 8 files (xxx.pde) plus a folder"data" with two images in it.
-- then run the file EFIS1_7.pde and the magic should come !
+- then run the file EFIS1_7.pde and the magic happens !
 
 Well, at first, it goes up and down in any direction, I know, but this is just because I use the mouse as input for many variables.
 
