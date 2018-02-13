@@ -1,6 +1,6 @@
 Welcome to the Efis-for-ultralight wiki!
 
-![](/images/efis17.jpg)
+![](https://github.com/francfly12/Efis-for-ultralight/blob/master/images/efis17.png)
 
 This is a light version of an Electric Flight Instrument System (EFIS)
 Purpose : Display aircraft flight parameters on a single Display.
